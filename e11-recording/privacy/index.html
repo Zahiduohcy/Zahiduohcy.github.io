@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Privacy policy for E11 Recording, an Android audio recorder that keeps recordings on your phone.">
+<title>E11 Recording Privacy Policy</title>
+<style>*,*::before,*::after{box-sizing:border-box} body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: one reading column; an "at a glance" panel, then numbered policy sections and one data-flow table. */
+:root {
+  --bg: #f6f6fb;
+  --paper: #ffffff;
+  --ink: #17183a;
+  --muted: #5d6185;
+  --rule: #e3e4f0;
+  --accent: #5b4cf5;
+  --accent-soft: #ecebfe;
+  --dot: #e8526f;
+  --ok: #1d7a55;
+  --ok-soft: #e4f4ec;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0e1c; --paper: #15172b; --ink: #ecedfb; --muted: #a2a5c7; --rule: #282b47;
+    --accent: #9a8cff; --accent-soft: #24224a; --dot: #ff7d96; --ok: #6fd3a4; --ok-soft: #12302a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d0e1c; --paper: #15172b; --ink: #ecedfb; --muted: #a2a5c7; --rule: #282b47;
+  --accent: #9a8cff; --accent-soft: #24224a; --dot: #ff7d96; --ok: #6fd3a4; --ok-soft: #12302a;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--body); font-size: 1.0625rem; line-height: 1.65;
+  padding-inline: 16px; padding-block: 0 64px;
+}
+.wrap { max-width: 44rem; margin: 0 auto; }
+
+header.top { padding-block: 40px 28px; display: flex; flex-direction: column; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.mark {
+  width: 44px; height: 44px; border-radius: 12px; flex: none;
+  background: linear-gradient(135deg, #5b4cf5, #7c5cff);
+  display: grid; place-items: center;
+}
+.mark svg { width: 30px; height: 30px; }
+.brand-name { font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+.brand-pkg { color: var(--muted); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+h1 {
+  font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 6vw, 2.75rem);
+  line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; margin: 6px 0 0;
+}
+.dates { color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+
+.glance {
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 16px;
+  padding: 22px 24px; margin-bottom: 36px;
+}
+.glance h2 { margin: 0 0 12px; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-family: var(--body); }
+.glance ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.glance li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
+.glance li > span { min-width: 0; }
+.tick {
+  width: 22px; height: 22px; border-radius: 50%; background: var(--ok-soft); color: var(--ok);
+  display: grid; place-items: center; margin-top: 3px;
+}
+.tick svg { width: 12px; height: 12px; }
+
+section { padding-block: 10px; border-top: 1px solid var(--rule); }
+section + section { margin-top: 18px; }
+h2.sec {
+  font-family: var(--display); font-weight: 700; font-size: 1.4rem; letter-spacing: -0.015em;
+  line-height: 1.25; text-wrap: balance; margin: 22px 0 8px;
+  display: flex; gap: 12px; align-items: baseline;
+}
+h2.sec .n { color: var(--accent); font-variant-numeric: tabular-nums; font-size: 1rem; min-width: 1.6em; }
+h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+p, li { max-width: 65ch; }
+p { margin: 8px 0; }
+ul.plain { padding-left: 1.2em; margin: 8px 0; }
+ul.plain li { margin: 4px 0; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+strong { font-weight: 700; }
+
+.table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--rule); border-radius: 12px; background: var(--paper); }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 0.95rem; }
+th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--rule); }
+tr:last-child td { border-bottom: 0; }
+th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; background: var(--accent-soft); }
+td:first-child { font-weight: 700; }
+.pill {
+  display: inline-block; font-size: 0.78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+}
+
+.contact {
+  margin-top: 14px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px;
+  padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between;
+}
+.contact .addr { font-weight: 700; font-size: 1.05rem; user-select: all; overflow-wrap: anywhere; min-width: 0; }
+.copy {
+  font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--accent); color: var(--accent); background: transparent;
+  border-radius: 999px; padding: 6px 14px;
+}
+.copy:hover { background: var(--accent-soft); }
+footer { color: var(--muted); font-size: 0.85rem; margin-top: 40px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 108 108"><g fill="#fff"><rect x="26.5" y="44" width="7" height="20" rx="3.5"/><rect x="38.5" y="37" width="7" height="34" rx="3.5"/><rect x="50.5" y="30" width="7" height="48" rx="3.5"/><rect x="62.5" y="37" width="7" height="34" rx="3.5"/><rect x="74.5" y="44" width="7" height="20" rx="3.5"/></g><circle cx="80" cy="36" r="4.5" fill="#ff6b8a"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">E11 Recording</div>
+        <div class="brand-pkg">Android app · com.zdrecords.eelevenapp</div>
+      </div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="dates"><span>Effective: 7 October 2026</span><span>Applies to version 1.0.1 and later</span></div>
+  </header>
+
+  <aside class="glance" aria-labelledby="glance-h">
+    <h2 id="glance-h">At a glance</h2>
+    <ul>
+      <li><span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Your recordings, transcripts, notes and photos are stored on your phone. We do not run servers and we never receive them.</span></li>
+      <li><span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>No account, no sign-in, no ads, no analytics and no tracking.</span></li>
+      <li><span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Audio is sent to Google's online speech service only for a language you have allowed, and only when your phone has no offline speech model for it. Strict Local mode turns this off completely.</span></li>
+      <li><span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Backups go only where you choose, and automatic backups are always encrypted with your own passphrase.</span></li>
+      <li><span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>We do not sell, rent or share your data with anyone.</span></li>
+    </ul>
+  </aside>
+
+  <section id="who">
+    <h2 class="sec"><span class="n">1</span>Who we are</h2>
+    <p>E11 Recording ("the app") is an audio recorder for Android that records, transcribes, summarizes and translates conversations. In this policy "we" and "us" means the developer of E11 Recording. You can reach us at the address in section 12.</p>
+    <p>This policy explains what information the app handles, where it is kept, when anything leaves your phone, and the choices you have.</p>
+  </section>
+
+  <section id="on-device">
+    <h2 class="sec"><span class="n">2</span>Information kept on your phone</h2>
+    <p>The app creates and stores the following only on your device, inside the app's private storage:</p>
+    <ul class="plain">
+      <li>Audio recordings you make or import, including phone-call recordings if you turn on call import.</li>
+      <li>Transcripts, summaries, translations, bookmarks, notes and tags.</li>
+      <li>Photos you take or attach to a recording.</li>
+      <li>Tasks, decisions and reminders the app finds in your transcripts, and calendar events you import.</li>
+      <li>Your custom vocabulary list and your app settings.</li>
+    </ul>
+    <p>None of this is uploaded to us. We have no server that could receive it. Android's automatic cloud backup is switched off for this app, so your library is not copied into your Google account's device backup either.</p>
+    <p>You can turn on encryption so the library is stored encrypted with a key held by Android's secure keystore, and you can set a PIN to lock the app.</p>
+  </section>
+
+  <section id="leaves">
+    <h2 class="sec"><span class="n">3</span>When information leaves your phone</h2>
+    <p>Only the situations below send anything off the device. Each one is optional or happens only because you asked for it.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">Who receives it</th><th scope="col">Your control</th></tr></thead>
+        <tbody>
+          <tr><td>Audio for transcription</td><td>Only for a language with no offline speech model on your phone, after you allow online speech for that language</td><td>Google's speech recognition service</td><td><span class="pill">Ask per language</span> Revoke in Settings, or use Strict Local</td></tr>
+          <tr><td>Language-pack downloads</td><td>The first time you translate a language pair or download a speech model</td><td>Google (the download request names the pack, not your text)</td><td><span class="pill">On request</span> Blocked in Strict Local</td></tr>
+          <tr><td>Backup files</td><td>When you export a backup, or daily if you turn on automatic backup</td><td>The folder you pick: phone storage, or a cloud service such as Google Drive</td><td><span class="pill">Off by default</span> Choose or forget the folder</td></tr>
+          <tr><td>Shared recordings or text</td><td>When you tap Share</td><td>The app you choose in Android's share sheet</td><td><span class="pill">Only when you share</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Online speech recognition</h3>
+    <p>Speech is transcribed on your phone whenever an offline model exists for the language. Some languages, for example Urdu on many phones, have no offline model. For those the app asks before using Google's online speech service. If you allow it, audio is streamed to Google while it is being transcribed. The app also falls back to the online service, for an allowed language only, if the on-device engine stops working. Google processes this audio under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. The app remembers your answer per language, and you can withdraw it at any time in Settings → Transcription. In Strict Local mode no audio ever leaves the phone; the recording is kept and can be transcribed later once an offline model is installed.</p>
+
+    <h3>Translation and text recognition</h3>
+    <p>Translation and reading text in photos run on your phone using Google's ML Kit. Your text and photos are not sent anywhere. Each language pair needs a one-time model download from Google. As described in Google's <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit terms</a>, these Google components may also send Google limited technical information about how the feature performs, such as device type and error rates, and may receive model updates. They do not send your recordings, transcripts or photos.</p>
+
+    <h3>Backups and the sync folder</h3>
+    <p>Backups are files you create. They contain your recordings, transcripts, notes and app settings, but never your PIN. You choose where they go: Downloads on your phone, or a folder you pick with Android's folder picker, which can belong to a cloud service such as Google Drive. If you pick a cloud folder, that service stores the file under its own privacy policy. Automatic daily backups are always encrypted with a passphrase you set. That passphrase is kept on your phone, sealed by Android's secure keystore, and is never sent to us or anyone else. Without it a backup cannot be opened, by you or by anyone.</p>
+  </section>
+
+  <section id="permissions">
+    <h2 class="sec"><span class="n">4</span>Permissions the app uses</h2>
+    <ul class="plain">
+      <li><strong>Microphone</strong> to record audio. Recording only happens after you start it.</li>
+      <li><strong>Notifications</strong> to show that a recording is running and to deliver reminders and the daily briefing.</li>
+      <li><strong>Music and audio files</strong> only if you turn on import of phone-call recordings saved by your phone's dialer.</li>
+      <li><strong>Foreground service (microphone)</strong> so a recording keeps going when the screen is locked.</li>
+      <li><strong>Exact alarms</strong> so reminders fire on time.</li>
+      <li><strong>Internet and network state</strong> for online speech and model downloads described in section 3.</li>
+      <li><strong>Run at startup and keep awake</strong> to restore your reminders after a restart and keep a recording running.</li>
+    </ul>
+    <p>The app does not request access to your location, contacts, call log, SMS, camera roll, or all files on the device. Photos are taken through Android's own camera, and files are opened through Android's file picker, so the app only sees what you select.</p>
+  </section>
+
+  <section id="calls">
+    <h2 class="sec"><span class="n">5</span>Recording other people</h2>
+    <p>Recordings often include other people's voices, and phone-call import brings in calls your phone's dialer has recorded. Those recordings stay on your phone like any other. Laws on recording conversations differ between countries and regions, and some require everyone's consent. You are responsible for telling people and getting consent where the law requires it. The app shows a reminder on the recording screen.</p>
+  </section>
+
+  <section id="dont">
+    <h2 class="sec"><span class="n">6</span>What we do not do</h2>
+    <ul class="plain">
+      <li>We do not collect, store or have access to your recordings, transcripts or any other content.</li>
+      <li>We do not sell, rent, trade or share personal information.</li>
+      <li>We do not show ads, use advertising identifiers, or include analytics, crash-reporting or tracking software.</li>
+      <li>We do not require an account or collect your name, email address or phone number.</li>
+    </ul>
+  </section>
+
+  <section id="security">
+    <h2 class="sec"><span class="n">7</span>Security</h2>
+    <p>Everything the app sends over the network, to Google's speech service or for model downloads, travels over encrypted HTTPS connections. On the phone your library sits in app-private storage that other apps cannot read, with optional encryption and PIN lock. Backup files are encrypted with your passphrase unless you deliberately choose an unencrypted export, which the app warns about.</p>
+  </section>
+
+  <section id="retention">
+    <h2 class="sec"><span class="n">8</span>Keeping and deleting your data</h2>
+    <p>Your data stays on your phone until you delete it. Deleted recordings go to Trash first and are removed permanently when you empty Trash. Uninstalling the app removes everything it stored on the phone. Backup files you saved are yours and stay where you put them until you delete them.</p>
+    <p>Because we hold no copy of your data, there is nothing for us to delete on your behalf. If you have any question about this, contact us.</p>
+  </section>
+
+  <section id="children">
+    <h2 class="sec"><span class="n">9</span>Children</h2>
+    <p>The app is intended for adults and is not directed at children under 13. We do not knowingly collect information from children, and the app collects no personal information from anyone.</p>
+  </section>
+
+  <section id="rights">
+    <h2 class="sec"><span class="n">10</span>Your choices and rights</h2>
+    <p>You control your data directly in the app: delete recordings, revoke online speech for any language, switch to Strict Local mode, turn automatic backups on or off, and forget the sync folder. Depending on where you live, you may have rights to access or delete personal data held about you. Since we do not hold any, these rights are met by the controls above, and we will answer any request you send us.</p>
+  </section>
+
+  <section id="changes">
+    <h2 class="sec"><span class="n">11</span>Changes to this policy</h2>
+    <p>If the app starts handling information differently, we will update this page and change the effective date at the top before that version is released.</p>
+  </section>
+
+  <section id="contact">
+    <h2 class="sec"><span class="n">12</span>Contact</h2>
+    <p>Questions about this policy or your data:</p>
+    <div class="contact">
+      <span class="addr" id="email">zahidalitech3@gmail.com</span>
+      <button class="copy" id="copy-email" type="button">Copy address</button>
+    </div>
+  </section>
+
+  <footer>E11 Recording · Privacy Policy · Effective 7 October 2026</footer>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-email');
+  var addr = document.getElementById('email');
+  if (!btn || !addr) return;
+  btn.addEventListener('click', function () {
+    var text = addr.textContent.trim();
+    var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy address'; }, 1600); };
+    var select = function () {
+      var r = document.createRange(); r.selectNodeContents(addr);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected, press copy';
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, select);
+      else select();
+    } catch (e) { select(); }
+  });
+})();
+</script>
+</body>
+</html>
